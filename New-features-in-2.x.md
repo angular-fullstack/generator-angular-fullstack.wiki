@@ -1,6 +1,6 @@
 ### Modular Client and Server
 
-Now using [Googles AngularJS app structure recommendations](https://docs.google.com/document/d/1XXMvReO8-Awi1EZXAXS4PzDzdNvV6pGcuaF4Q9821Es/pub). This new structure makes maintainability much easier on large apps, and allows for more code reuse.
+Now using [Googles AngularJS app structure recommendations](https://docs.google.com/document/d/1XXMvReO8-Awi1EZXAXS4PzDzdNvV6pGcuaF4Q9821Es/pub). This new structure makes maintaining large apps much easier, and allows for more code reuse.
 
 In addition to the client, the structure of the server has gotten an overhaul, getting a similar modular structure, and taking advantage of the Express 4 modular routing system. 
 
