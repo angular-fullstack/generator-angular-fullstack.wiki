@@ -21,7 +21,7 @@ Use ng-templates to concatenate all the html/jade views into a single javascript
 Adjust build process to allow tests being kept alongside code.
 
 ### Generator Improvements
-Rewrite of generator. Took all the client side stuff out and moved it into generator-ng-component. Use composition to allow you to continue to use those generators. Added useful tests to the generator and started using travis ci.
+Rewrite of generator. Took all the client side sub-generators and moved them into generator-ng-component. Use composition to allow you to continue to use those generators. Added useful tests to the generator and started using travis ci.
 
 ### Other improvements
 Built in support for protractor tests. Just run `npm run update-webdriver` and you can start running protractor tests with the `grunt test:e2e` task.
