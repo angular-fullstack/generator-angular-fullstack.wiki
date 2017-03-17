@@ -2,7 +2,7 @@
 
 See the [Getting Started](https://angular-fullstack.github.io/get-started/) documentation to get you started quickly with our generator.
 
-# [FAQ](https://angular-fullstack.github.io/get-started/)
+# [FAQ](https://github.com/angular-fullstack/generator-angular-fullstack/wiki/FAQ)
 
 Please see the [FAQ](https://github.com/angular-fullstack/generator-angular-fullstack/wiki/FAQ) for frequently  ask question by users.
 
