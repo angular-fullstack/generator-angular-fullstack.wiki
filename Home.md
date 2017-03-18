@@ -8,7 +8,7 @@ Join our channel on [Gitter](https://gitter.im/angular-fullstack/generator-angul
 
 # [FAQ](https://github.com/angular-fullstack/generator-angular-fullstack/wiki/FAQ)
 
-Please see the [FAQ](https://github.com/angular-fullstack/generator-angular-fullstack/wiki/FAQ) for frequently  ask question by users.
+Please see the [FAQ](https://github.com/angular-fullstack/generator-angular-fullstack/wiki/FAQ) for frequently  asked question by users.
 
 # [Common Errrors](https://github.com/angular-fullstack/generator-angular-fullstack/wiki/Common-Errors)
 
